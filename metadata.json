@@ -1,0 +1,8 @@
+{
+  "name": "DAM MUSIC PLAYER",
+  "description": "Aplikasi pemutar musik fidelitas tinggi dengan dukungan audio Hi-Res (FLAC, WAV 24-bit, AAC) dan daftar putar kustom.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
